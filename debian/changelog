@@ -1,0 +1,12 @@
+libdll (1.0.0-1) unstable; urgency=medium
+
+  * Initial release of doubly linked list library
+  * Features include:
+    - Complete memory management with Rule of Three
+    - Exception-safe allocation methods
+    - Comprehensive error handling with enum return codes
+    - Professional documentation with Doxygen format
+    - Both shared and static library variants
+    - Cross-platform compatibility
+
+ -- Ashutosh Tiwari <ashutoshktiwari91@gmail.com>  Mon, 23 Sep 2024 10:00:00 +0530
