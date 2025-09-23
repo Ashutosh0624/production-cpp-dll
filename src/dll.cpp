@@ -72,6 +72,34 @@ dll::dll(dll&& other)noexcept: head {other.head} {
 
 
 /**
+ * @brief dll move assignment operator definition.
+ * @param other - rvalue reference to another dll object
+ * @return reference to current object (*this)
+ * @details
+ * Moves resources from temporary dll object efficiently without copying.
+ * Ensures self-assignment safety and proper cleanup.
+ */
+
+dll& dll::operator=(dll&& other) noexcept {
+    // Self-assignment check (though unlikely with move semantics)
+    if (this == &other) {
+        return *this;
+    }
+    
+    // Clean up current resources
+    while (head) {
+        delete_head();
+    }
+    
+    // Transfer ownership from other
+    head = other.head;
+    other.head = nullptr;  // Leave other in valid but empty state
+    
+    return *this;
+}
+
+
+/**
  * @brief dll assignment operator definition.
  * @param other - const reference to another dll object
  * @return reference to current object (*this)
