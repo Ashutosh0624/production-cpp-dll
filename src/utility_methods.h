@@ -7,6 +7,9 @@
  * helper functions for linked list implementation.
  */
 
+#ifndef UTILITY_METHODS_H
+#define UTILITY_METHODS_H
+
 enum class ll_utility{
     SUCCESS = 0,
     EMPTY_LIST = 1,
@@ -16,5 +19,7 @@ enum class ll_utility{
     MEMORY_ALLOCATION_FAILED = -4,
     NODE_NOT_FOUND = -5
 };
+
+#endif
 
 
