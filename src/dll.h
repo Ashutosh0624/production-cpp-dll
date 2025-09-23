@@ -61,6 +61,9 @@
 
          dll(dll&& other)noexcept;
 
+         // move assignment
+         dll& operator=(dll&& other) noexcept; 
+
          // destructor 
          ~dll();
 
