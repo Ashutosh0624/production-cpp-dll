@@ -1,0 +1,27 @@
+Source: libdll
+Section: libs
+Priority: optional
+Maintainer: Ashutosh Tiwari ashutoshktiwari91@gmail.com
+Build-Depends: debhelper-compat (= 13), cmake (>= 3.16), g++ (>= 9)
+Standards-Version: 4.6.0
+Homepage: https://github.com/Ashutosh0624/production-cpp-dll/tree/main
+
+Package: libdll1
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Doubly Linked List Library (runtime)
+ A production-ready C++ doubly linked list library with comprehensive
+ error handling and memory management using RAII principles.
+ .
+ This package contains the runtime libraries.
+
+Package: libdll-dev
+Section: libdevel
+Architecture: any
+Depends: libdll1 (= ${binary:Version}), ${misc:Depends}
+Description: Doubly Linked List Library (development files)
+ A production-ready C++ doubly linked list library with comprehensive
+ error handling and memory management using RAII principles.
+ .
+ This package contains the development files including headers
+ and static libraries needed for compilation.
