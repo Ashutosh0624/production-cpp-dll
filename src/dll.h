@@ -5,8 +5,8 @@
  * @details
  * This is the header file for doubly linkedlist.
  */
-#ifndef dll_h
-#define dll_h 
+#ifndef DLL_H
+#define DLL_H 
 
 #include<iostream>
 #include<iomanip>
