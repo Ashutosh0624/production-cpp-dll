@@ -5,7 +5,9 @@
  * @details
  * This is the header file for doubly liunkedlist.
  */
- 
+#ifndef dll_h
+#define dll_h 
+
 #include<iostream>
 #include<iomanip>
 #include<cstddef>
@@ -73,4 +75,6 @@
         ll_utility delete_nth_node(const int pos);
         ll_utility  node_count(size_t* len);
 };
+
+#endif 
         
