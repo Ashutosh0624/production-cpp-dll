@@ -3,7 +3,7 @@
  * @brief  Header file for doubly linked list.
  * @Day    23rd September 2025
  * @details
- * This is the header file for doubly liunkedlist.
+ * This is the header file for doubly linkedlist.
  */
 #ifndef dll_h
 #define dll_h 
