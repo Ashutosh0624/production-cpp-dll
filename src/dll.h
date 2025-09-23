@@ -44,9 +44,8 @@
  */
  
  class dll{
+     node *head;
      public:
-         node *head;
-
          // constructor 
          dll();
 
